@@ -17,3 +17,15 @@ Things-Detector/
     ├── thing.names
     ├── frozen_inference_graph.pb
     └── ssd_mobilenet_v3_large_coco_2020_01_14.pbtxt
+
+Installation
+Install OpenCV:
+pip install opencv-python
+
+How to Run
+1. Make sure all model files are inside ./The Model.
+
+2.Run the Python script:
+python main.py
+
+3. Press q to quit.
